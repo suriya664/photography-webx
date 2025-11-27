@@ -1,0 +1,1007 @@
+/* Responsive CSS for Photography Portfolio */
+
+/* Base responsive rules */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Prevent horizontal overflow */
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Ensure containers don't exceed viewport */
+.container,
+.max-w-6xl,
+.max-w-7xl,
+.max-w-4xl,
+.max-w-5xl {
+  max-width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Fix long text overflow */
+p, span, a, h1, h2, h3, h4, h5, h6 {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Mobile Menu Fixes */
+#mobileMenu {
+  width: 100% !important;
+  max-width: 100% !important;
+  right: 0 !important;
+  left: 0 !important;
+}
+
+/* Button responsiveness */
+button,
+a[class*="rounded-full"] {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Form inputs */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Grid fixes */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Grid responsiveness */
+@media (max-width: 768px) {
+  .grid.gap-8 {
+    gap: 1.5rem !important;
+  }
+  
+  .grid.gap-12 {
+    gap: 2rem !important;
+  }
+  
+  /* Ensure single column on mobile */
+  .md\:grid-cols-2 > *,
+  .md\:grid-cols-3 > *,
+  .lg\:grid-cols-3 > * {
+    grid-column: span 1 !important;
+  }
+}
+
+@media (max-width: 425px) {
+  .grid.gap-8 {
+    gap: 1rem !important;
+  }
+  
+  .grid.gap-12 {
+    gap: 1.5rem !important;
+  }
+  
+  /* Cards in grid */
+  .grid > [class*="rounded-3xl"],
+  .grid > [class*="rounded-2xl"] {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+/* Card responsiveness */
+[class*="rounded-3xl"],
+[class*="rounded-2xl"] {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Footer fixes */
+footer {
+  overflow-x: hidden;
+}
+
+footer .flex {
+  flex-wrap: wrap;
+}
+
+/* ============================================
+   BREAKPOINT: 320px (Extra Small Mobile)
+   ============================================ */
+@media screen and (max-width: 320px) {
+  /* Typography */
+  h1 {
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+  }
+  
+  h2 {
+    font-size: 1.25rem !important;
+  }
+  
+  h3 {
+    font-size: 1.125rem !important;
+  }
+  
+  /* Spacing */
+  .px-6,
+  .px-4 {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+  
+  .py-24,
+  .py-20,
+  .py-16 {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+  
+  /* Buttons */
+  button,
+  a[class*="rounded-full"] {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.75rem !important;
+  }
+  
+  /* Mobile menu */
+  #mobileMenu {
+    width: 100% !important;
+  }
+  
+  /* Footer */
+  footer .flex {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    align-items: flex-start !important;
+  }
+  
+  /* Cards */
+  [class*="p-8"] {
+    padding: 1rem !important;
+  }
+  
+  [class*="p-6"] {
+    padding: 0.75rem !important;
+  }
+  
+  /* Grid gaps */
+  .gap-8,
+  .gap-12 {
+    gap: 1rem !important;
+  }
+  
+  /* Hero section */
+  .hero-bg {
+    min-height: 60vh !important;
+  }
+  
+  /* Social buttons */
+  footer a[class*="rounded-full"] {
+    font-size: 0.7rem !important;
+    padding: 0.5rem 0.75rem !important;
+  }
+}
+
+/* ============================================
+   BREAKPOINT: 375px (Small Mobile)
+   ============================================ */
+@media screen and (min-width: 321px) and (max-width: 375px) {
+  /* Typography */
+  h1 {
+    font-size: 1.75rem !important;
+  }
+  
+  h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  /* Spacing */
+  .px-6 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  .py-24 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  
+  /* Buttons */
+  button,
+  a[class*="rounded-full"] {
+    padding: 0.625rem 1.25rem !important;
+    font-size: 0.8125rem !important;
+  }
+  
+  /* Cards */
+  [class*="p-8"] {
+    padding: 1.25rem !important;
+  }
+  
+  /* Grid gaps */
+  .gap-8 {
+    gap: 1.25rem !important;
+  }
+  
+  .gap-12 {
+    gap: 1.5rem !important;
+  }
+  
+  /* Footer spacing */
+  footer .gap-6,
+  footer .gap-4 {
+    gap: 0.75rem !important;
+  }
+}
+
+/* ============================================
+   BREAKPOINT: 425px (Medium Mobile)
+   ============================================ */
+@media screen and (min-width: 376px) and (max-width: 425px) {
+  /* Typography */
+  h1 {
+    font-size: 2rem !important;
+  }
+  
+  h2 {
+    font-size: 1.75rem !important;
+  }
+  
+  /* Spacing */
+  .px-6 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+  
+  .py-24 {
+    padding-top: 3.5rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+  
+  /* Buttons */
+  button,
+  a[class*="rounded-full"] {
+    padding: 0.75rem 1.5rem !important;
+  }
+  
+  /* Cards */
+  [class*="p-8"] {
+    padding: 1.5rem !important;
+  }
+  
+  /* Grid gaps */
+  .gap-8 {
+    gap: 1.5rem !important;
+  }
+  
+  .gap-12 {
+    gap: 2rem !important;
+  }
+  
+  /* Header */
+  header .text-sm {
+    font-size: 0.8125rem !important;
+  }
+  
+  /* Footer links */
+  footer a {
+    font-size: 0.8125rem !important;
+  }
+}
+
+/* ============================================
+   BREAKPOINT: 768px (Tablet)
+   ============================================ */
+@media screen and (min-width: 426px) and (max-width: 768px) {
+  /* Grid adjustments */
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  
+  /* Flex adjustments */
+  .md\:flex-row {
+    flex-direction: row !important;
+  }
+  
+  /* Spacing */
+  .px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  h2 {
+    font-size: 2rem !important;
+  }
+  
+  /* Cards */
+  [class*="p-8"] {
+    padding: 1.75rem !important;
+  }
+  
+  /* Footer */
+  footer .md\:flex-row {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+  }
+  
+  /* Forms */
+  form .md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Hero carousel */
+  #heroCarouselModal img {
+    height: auto !important;
+    max-height: 60vh !important;
+  }
+  
+  /* Lightbox */
+  #lightbox img {
+    max-height: 70vh !important;
+    max-width: 90vw !important;
+  }
+  
+  /* Testimonial carousel */
+  #testimonialTrack article {
+    padding: 1.5rem !important;
+  }
+}
+
+/* ============================================
+   BREAKPOINT: 1024px (Small Desktop/Tablet Landscape)
+   ============================================ */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  /* Grid adjustments */
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  
+  /* Container max-widths */
+  .max-w-6xl {
+    max-width: 90% !important;
+  }
+  
+  .max-w-7xl {
+    max-width: 95% !important;
+  }
+  
+  /* Spacing */
+  .px-6 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  
+  /* Cards */
+  [class*="p-8"] {
+    padding: 2rem !important;
+  }
+  
+  /* Forms */
+  form .lg\:grid-cols-\[1\.1fr\,0\.9fr\] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* About page grid */
+  .md\:grid-cols-\[1\.1fr\,0\.9fr\] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Footer */
+  footer .md\:flex-row {
+    flex-wrap: wrap !important;
+  }
+}
+
+/* ============================================
+   GENERAL RESPONSIVE FIXES
+   ============================================ */
+
+/* Prevent text overflow */
+.whitespace-nowrap {
+  white-space: normal !important;
+}
+
+@media (min-width: 640px) {
+  .whitespace-nowrap {
+    white-space: nowrap !important;
+  }
+}
+
+/* Image containers */
+img[class*="object-cover"],
+img[class*="object-contain"] {
+  width: 100%;
+  height: auto;
+}
+
+/* Fix iframe responsiveness */
+iframe {
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Fix carousel images */
+#heroCarouselTrack img,
+#testimonialTrack img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Portfolio grid items */
+.portfolio-item {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Contact form layout */
+@media (max-width: 768px) {
+  .lg\:grid-cols-\[1\.1fr\,0\.9fr\] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Form inputs */
+  form input[type="text"],
+  form input[type="email"],
+  form textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  
+  /* Form grid */
+  form .md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Form spacing */
+  form .gap-6 {
+    gap: 1rem !important;
+  }
+  
+  /* Form padding */
+  form[class*="p-8"] {
+    padding: 1.5rem !important;
+  }
+  
+  /* Contact form side content */
+  .space-y-8 > * {
+    margin-top: 1.5rem !important;
+  }
+  
+  /* Map iframe */
+  .h-72 {
+    height: 250px !important;
+  }
+}
+
+/* Form fixes for small screens */
+@media (max-width: 425px) {
+  form[class*="p-8"] {
+    padding: 1rem !important;
+  }
+  
+  form label {
+    display: block !important;
+    width: 100% !important;
+  }
+  
+  form button[type="submit"] {
+    width: 100% !important;
+  }
+  
+  /* Newsletter form */
+  form.flex.flex-col.gap-4.sm\:flex-row {
+    flex-direction: column !important;
+  }
+  
+  form.flex.flex-col.gap-4.sm\:flex-row input {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  
+  form.flex.flex-col.gap-4.sm\:flex-row button {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+/* About page image */
+@media (max-width: 768px) {
+  .md\:grid-cols-\[1\.1fr\,0\.9fr\] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .md\:justify-end {
+    justify-content: center !important;
+  }
+}
+
+/* Home alt page */
+@media (max-width: 768px) {
+  .md\:flex-row {
+    flex-direction: column !important;
+  }
+  
+  .md\:w-1\/2 {
+    width: 100% !important;
+  }
+}
+
+/* Fix button groups */
+.flex.flex-col.gap-4.sm\:flex-row {
+  flex-direction: column !important;
+}
+
+@media (min-width: 640px) {
+  .flex.flex-col.gap-4.sm\:flex-row {
+    flex-direction: row !important;
+  }
+}
+
+/* Button spacing fixes */
+@media (max-width: 425px) {
+  .flex.flex-col.gap-4,
+  .flex.flex-col.gap-3 {
+    gap: 0.75rem !important;
+  }
+  
+  button,
+  a[class*="rounded-full"] {
+    width: 100% !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+  
+  /* Hero buttons */
+  .mt-10.flex.flex-col.gap-4.sm\:flex-row {
+    gap: 0.75rem !important;
+  }
+  
+  .mt-10.flex.flex-col.gap-4.sm\:flex-row > * {
+    width: 100% !important;
+  }
+}
+
+/* Portfolio page button fixes */
+@media (max-width: 425px) {
+  .flex.flex-col.gap-3.sm\:flex-row {
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+  }
+  
+  .flex.flex-col.gap-3.sm\:flex-row > * {
+    width: 100% !important;
+  }
+}
+
+/* Header fixes */
+header .flex {
+  flex-wrap: wrap;
+}
+
+header nav {
+  flex-wrap: wrap;
+}
+
+/* Fix dropdown menus */
+.absolute {
+  position: absolute;
+}
+
+@media (max-width: 768px) {
+  .absolute.right-0 {
+    right: auto !important;
+    left: 0 !important;
+  }
+}
+
+/* Fix testimonial carousel padding */
+@media (max-width: 425px) {
+  #testimonialTrack article {
+    padding: 1rem !important;
+  }
+  
+  #testimonialTrack article p {
+    font-size: 0.875rem !important;
+  }
+}
+
+/* Fix portfolio filter buttons */
+@media (max-width: 425px) {
+  .portfolio-filter {
+    font-size: 0.75rem !important;
+    padding: 0.5rem 0.75rem !important;
+  }
+}
+
+/* Fix social media buttons in footer */
+@media (max-width: 768px) {
+  footer .flex.items-center.gap-4 {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  
+  footer a[class*="rounded-full"] {
+    font-size: 0.75rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+  
+  /* Footer link wrapping */
+  footer .flex.flex-nowrap {
+    flex-wrap: wrap !important;
+  }
+  
+  footer .gap-6 {
+    gap: 0.75rem !important;
+  }
+}
+
+/* Fix footer on very small screens */
+@media (max-width: 425px) {
+  footer {
+    padding: 1.5rem 1rem !important;
+  }
+  
+  footer .max-w-6xl {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  footer .flex-col.gap-10 {
+    gap: 1.5rem !important;
+  }
+  
+  footer .md\:flex-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  
+  footer .flex.flex-nowrap {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.5rem !important;
+  }
+}
+
+/* Fix header logo and menu */
+@media (max-width: 425px) {
+  header a[href="index.html"] {
+    font-size: 0.75rem !important;
+  }
+  
+  header .gap-1 {
+    gap: 0.25rem !important;
+  }
+}
+
+/* Ensure no horizontal scroll */
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Fix long email addresses and phone numbers */
+a[href^="mailto:"],
+a[href^="tel:"] {
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
+
+/* Fix tracking-wide on small screens */
+@media (max-width: 425px) {
+  .tracking-wide,
+  .tracking-wider,
+  .tracking-\[0\.35em\] {
+    letter-spacing: 0.1em !important;
+  }
+}
+
+/* Additional responsive fixes */
+
+/* Fix header on small screens */
+@media (max-width: 425px) {
+  header {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+  
+  header .px-2 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+  
+  header .gap-1 {
+    gap: 0.25rem !important;
+  }
+  
+  header .gap-2 {
+    gap: 0.5rem !important;
+  }
+}
+
+/* Fix section padding */
+@media (max-width: 425px) {
+  section {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  section .px-6 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  section .px-4 {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+}
+
+/* Fix main content padding */
+@media (max-width: 425px) {
+  main {
+    padding-top: 3.5rem !important;
+  }
+  
+  main .pt-16 {
+    padding-top: 3.5rem !important;
+  }
+}
+
+/* Fix hero section */
+@media (max-width: 425px) {
+  .hero-bg {
+    min-height: 50vh !important;
+    padding: 2rem 1rem !important;
+  }
+  
+  .hero-bg .px-6 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  .hero-bg h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+  }
+  
+  .hero-bg p {
+    font-size: 0.875rem !important;
+  }
+}
+
+/* Fix about page grid */
+@media (max-width: 768px) {
+  .md\:grid-cols-\[1\.1fr\,0\.9fr\] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .md\:grid-cols-\[1\.1fr\,0\.9fr\] > div:last-child {
+    margin-top: 2rem !important;
+  }
+}
+
+/* Fix home-alt page layout */
+@media (max-width: 768px) {
+  .md\:flex-row {
+    flex-direction: column !important;
+  }
+  
+  .md\:w-1\/2 {
+    width: 100% !important;
+  }
+  
+  .flex-col-reverse {
+    flex-direction: column-reverse !important;
+  }
+}
+
+/* Fix testimonial carousel */
+@media (max-width: 425px) {
+  #testimonialTrack {
+    padding: 0 !important;
+  }
+  
+  #testimonialTrack article {
+    padding: 1rem !important;
+    min-height: auto !important;
+  }
+  
+  #testimonialTrack article .flex.items-center.gap-3 {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem !important;
+  }
+  
+  #testimonialTrack article img {
+    width: 3rem !important;
+    height: 3rem !important;
+  }
+}
+
+/* Fix portfolio filter buttons */
+@media (max-width: 425px) {
+  .flex.flex-wrap.justify-center.gap-3 {
+    gap: 0.5rem !important;
+    justify-content: flex-start !important;
+  }
+  
+  .portfolio-filter {
+    font-size: 0.7rem !important;
+    padding: 0.4rem 0.7rem !important;
+  }
+}
+
+/* Fix lightbox and modals */
+@media (max-width: 768px) {
+  #lightbox {
+    padding: 1rem !important;
+  }
+  
+  #lightboxImage {
+    max-width: 95vw !important;
+    max-height: 85vh !important;
+  }
+  
+  #heroCarouselModal {
+    padding: 1rem !important;
+  }
+  
+  #heroCarouselModal img {
+    max-height: 50vh !important;
+  }
+  
+  #closeLightbox,
+  #closeHeroCarousel {
+    right: 1rem !important;
+    top: 1rem !important;
+    font-size: 2rem !important;
+  }
+}
+
+/* Fix dropdown menus */
+@media (max-width: 768px) {
+  .absolute.right-0.top-full {
+    right: auto !important;
+    left: 0 !important;
+  }
+  
+  .absolute.left-0.mt-2 {
+    left: 0 !important;
+    right: auto !important;
+  }
+}
+
+/* Ensure no fixed widths cause overflow */
+@media (max-width: 1024px) {
+  [style*="width"],
+  [class*="w-"] {
+    max-width: 100% !important;
+  }
+  
+  .min-w-\[160px\] {
+    min-width: auto !important;
+    width: 100% !important;
+  }
+}
+
+/* Fix text alignment on mobile */
+@media (max-width: 768px) {
+  .text-center {
+    text-align: center !important;
+  }
+  
+  .text-left {
+    text-align: left !important;
+  }
+  
+  .text-right {
+    text-align: left !important;
+  }
+  
+  /* Keep right alignment for mobile menu */
+  #mobileMenu .text-right {
+    text-align: right !important;
+  }
+}
+
+/* Fix spacing utilities on mobile */
+@media (max-width: 425px) {
+  .mt-10 {
+    margin-top: 1.5rem !important;
+  }
+  
+  .mt-12 {
+    margin-top: 2rem !important;
+  }
+  
+  .mt-8 {
+    margin-top: 1.25rem !important;
+  }
+  
+  .mt-6 {
+    margin-top: 1rem !important;
+  }
+  
+  .mt-4 {
+    margin-top: 0.75rem !important;
+  }
+  
+  .mt-3 {
+    margin-top: 0.5rem !important;
+  }
+  
+  .mt-2 {
+    margin-top: 0.5rem !important;
+  }
+}
+
+/* Fix journal page cards */
+@media (max-width: 768px) {
+  .md\:grid-cols-3 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Fix services page grid */
+@media (max-width: 768px) {
+  .lg\:grid-cols-3 {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Ensure all images are responsive */
+img[src],
+img[srcset] {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* Fix iframe responsiveness */
+iframe[src*="google.com/maps"],
+iframe[src*="maps"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 250px !important;
+}
+
+@media (max-width: 425px) {
+  iframe[src*="google.com/maps"],
+  iframe[src*="maps"] {
+    min-height: 200px !important;
+  }
+}
+
